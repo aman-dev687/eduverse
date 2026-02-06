@@ -1,20 +1,22 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# EduVerse
 
-# Run and deploy your AI Studio app
+All-in-One AI Study Companion
 
-This contains everything you need to run your app locally.
+EduVerse is a Progressive Web App (PWA) designed to help students study smarter using AI-powered tools like homework solving, note summarization, doubt clearing, and more.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1h4V331cvTtwUtOaosOE2ydb0rwgCzEUC
+## Features
+- AI Homework Solver
+- Smart Notes & Summaries
+- Doubt Clearing Assistant
+- Offline Support (PWA)
+- Installable on Mobile & Desktop
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
+1. Install dependencies
+npm install
 
+2. Add your Gemini API key in environment variables
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+3. Start the app
+npm run dev

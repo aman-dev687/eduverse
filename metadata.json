@@ -1,0 +1,7 @@
+{
+  "name": "EduVerse",
+  "description": "A comprehensive AI-powered study ecosystem for students featuring a personal tutor, subject-specific experts, homework solver, smart notes, and a secure emotional support diary.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

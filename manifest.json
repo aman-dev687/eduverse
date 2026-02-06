@@ -1,0 +1,24 @@
+
+{
+  "name": "Eduverse - AI Study Ecosystem",
+  "short_name": "Eduverse",
+  "description": "Your personal AI-powered study companion.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "https://lh3.googleusercontent.com/d/1aO79RiBE3ZZv4cB6IivTjDTFRego8Vy3",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://lh3.googleusercontent.com/d/1aO79RiBE3ZZv4cB6IivTjDTFRego8Vy3",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

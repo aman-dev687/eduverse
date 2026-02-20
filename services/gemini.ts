@@ -3,8 +3,7 @@ import { GoogleGenAI, GenerateContentResponse, Type, Modality } from "@google/ge
 
 // @google/genai Guideline: Create a new instance right before making an API call.
 const getAI = () => {
-  const apiKey = import.meta.env.VITE_GEMINI_KEY;
-
+  const apiKey = process.env.API_KEY;
   if (!apiKey || apiKey === 'undefined' || apiKey === '') {
     throw new Error("API_KEY_MISSING: The system cannot find your Google Gemini API Key. Ensure it is set in your environment variables.");
   }
